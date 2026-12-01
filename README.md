@@ -18,3 +18,6 @@ Healthy Posture - десктопное приложение, способное 
    `pip install -r requirements.txt`
 5) Запустить файл main.py:
    `python main.py`.
+
+# Описание результатов работы:
+https://drive.google.com/file/d/1jKlbnROJCg7djPh91FOhfyWH2w7eev_a/view?usp=sharing
